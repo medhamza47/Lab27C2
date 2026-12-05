@@ -46,7 +46,7 @@ public class Book {
     }
 
     public void borrowCopy() {
-        if (stock == 0) {
+        if (stock <= 0) {
             throw new ResponseStatusException(HttpStatus.CONFLICT, "Stock épuisé");
         }
         stock--;
